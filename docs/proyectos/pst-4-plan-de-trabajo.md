@@ -1,42 +1,42 @@
 # 🚀 Plan de Trabajo, Cronograma y Calendario de Ejecución — PST IV
 ### Actualización y Corrección Integral de Fases I a V (Normativa PNFI 2018)
 **Meta General:** Transformar el documento heredado de PST III en el informe formal de **PST IV**, corrigiendo inconsistencias, eliminando menciones desfasadas (Activos Fijos, Excel, Superset, `Next.js`, `dory_backend`, cobros/facturación) y completando formalmente **hasta la Fase V inclusive**.  
-**Fecha de Actualización y Auditoría:** **Viernes 27 de Noviembre de 2026** *(última edición registrada en Google Docs: 02/11/2026 noche — 24 días sin cambios)*.
+**Fecha de Actualización y Auditoría:** **Viernes 27 de Noviembre de 2026 (Post-depuración de Preliminares y Fase I)**.
 
 ---
 
 ## 📈 Tablero de Avance Global del Proyecto
 
 ```text
-[█████████████░░░░░░░] 65% Avance Real de Preliminares y Fases I a III
+[██████████████░░░░░░] 72% Avance Real de Preliminares y Fases I a III
 
-Preliminares (Portada e Índices):  [███████░░░░░░░░░░░░░]  35% (Índices con Activos Fijos PST II; fecha Mayo 2026)
-Fase I   (Diagnóstico y Negocio):  [█████████████████░░░]  85% (FODA/Árbol/Reflexión OK; Organigrama 2025, Actividad vieja y restos Next.js/facturación)
+Preliminares (Portada e Índices):  [███████████████░░░░░]  75% (Portada unificada nov. 2026 e índices viejos purgados; faltan datos/actas de cierre)
+Fase I   (Diagnóstico y Negocio):  [██████████████████░░]  92% (Textos y tablas 100% limpios; solo faltan imágenes: Organigrama, Actividad, CUN y Cuadro 2)
 Fase II  (Ingeniería y Software):  [████████████████████] 100% (¡Aprobada y Cerrada al 100% por Daniel y José!)
-Fase III (Pruebas y Auditoría):    [█░░░░░░░░░░░░░░░░░░░]   5% (RETRASO CRÍTICO: sin cambios en 24 días; texto 2025 con Superset y sin Auditoría)
+Fase III (Pruebas y Auditoría):    [█░░░░░░░░░░░░░░░░░░░]   5% (RETRASO CRÍTICO: texto 2025 con Superset y sin Auditoría Informática)
 Fase IV  (Resultados y Logros):    [░░░░░░░░░░░░░░░░░░░░]   0% (Texto viejo PST III con Superset/Excel, Packet Tracer 192.168.1.0, Reflexión vacía)
 Fase V   (Manuales y Normativas):  [░░░░░░░░░░░░░░░░░░░░]   0% (No existe aún en el documento; 5 entregables PNFI 2018 pendientes)
 ```
 
-> [!WARNING]
-> **Veredicto para Revisión Docente (27/11/2026):**  
-> - **Fase II** es la única fase **100% limpia y lista para entrega**.  
-> - **Portada/Índices + Fase I** requieren limpieza previa antes de enviar a la profesora Eglee Rivas (eliminar índices viejos con Activos Fijos, corregir Organigrama 2025, rehacer Diagrama de Actividad y depurar contradicciones técnicas con Fase II).  
+> [!TIP]
+> **Veredicto para Revisión Docente (27/11/2026 — Actualizado):**  
+> - **Preliminares + Fase I (texto y tablas) + Fase II** quedaron depurados y coherentes con PST IV (`0` menciones a Activos Fijos, `Next.js`, `dory_backend`, `hojas de cálculo`, `Superset` o facturación prohibida).  
+> - **Fase II** está **100% lista**; **Preliminares + Fase I** son **presentables para revisión parcial** advirtiendo que el `Cuadro N° 2` (Cronograma) espera fechas consensuadas y quedan por sustituir las imágenes de **Organigrama 2025 (Albany)** y **Diagrama de Actividad / ajuste CUN (Jesús Hernández)**.  
 > - **Fases III, IV y V** **NO están entregables todavía** porque conservan contenido heredado de PST III (diciembre 2025 / Apache Superset / Excel).
 
 ---
 
 ## 📅 Registro de Auditoría y Verificación (27 de Noviembre de 2026)
 
-| Integrante / Área | Fase / Responsabilidad | Estado | % Avance | ✅ Logros Verificados en Google Docs | ⏳ Pendiente Crítico / Hallazgos al 27/11 |
+| Integrante / Área | Fase / Responsabilidad | Estado | % Avance | ✅ Logros Verificados en Google Docs | ⏳ Pendiente Real / Siguiente Paso |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| **Transversal (Equipo)** | **Preliminares y Fase I:** Portada, Índices, Cronograma y Alcance | **⚠️ LIMPIEZA URGENTE** | **35%** | • Cuadro N° 1 (Conformación del equipo 2026) actualizado. | • **Índices contaminados con PST II:** Índice de Cuadros e Imágenes listan *Activos Fijos*; falta toda la Fase II en los 3 índices.<br>• **Portada/Contraportada:** Fecha *"Mayo de 2026"*, cédula docente `xxxxxxxx`, título inconsistente en 3 sitios.<br>• **Cuadro N° 2 (Cronograma):** Columna `TIEMPO DE DURACIÓN` completamente vacía.<br>• **Alcance (Fase I):** Menciona `Next.js`, `dory_backend`, facturación y Portal de Clientes (`RF-12`) como terminado. |
-| **Daniel Pérez** | **Fase II:** Requerimientos y CUS | **✅ 100% COMPLETADO** | **100%** | • 13 Requerimientos Funcionales (`RF-01` al `RF-13`).<br>• 15 Requerimientos No Funcionales (`RNF-01` al `RNF-15`).<br>• 10 fichas CUS (`CUS-01` a `CUS-10`).<br>• **4 diagramas CUS separados y rotulados** (`Imágenes N° 10, 11, 12 y 13`) con fuente `Pérez Daniel (2026)`. | *Fase II cerrada y aprobada.* *(Microdetalles cosméticos opcionales: barra `|` sobrante en intro CUS y tab antes de `:` en Imagen 11).* |
-| **José Zúñiga** | **Fase II:** Arquitectura, BD y UML | **✅ 100% COMPLETADO** | **100%** | • Arquitectura de 3 pilares (`Imagen N° 14`).<br>• Modelo de Clases (`Imagen N° 15`) y Secuencia (`Imagen N° 16`).<br>• Modelo Relacional E/R (`Imagen N° 17`) y **19 tablas de Diccionario de Datos** (`Cuadros N° 19 al 37`).<br>• Navegación y Carta Estructurada vertical (`Imágenes N° 18 y 19`).<br>• Componentes y Despliegue (`Imágenes N° 20 y 21`).<br>• Metodología MeRinde + Calidad RECLAMO y Reflexión Crítica de Fase II (`Zúñiga S. José D., 2026`). | *Fase II cerrada y aprobada.* *(Microdetalle cosmético opcional: bajar con `Enter` la línea `Fuente:` en Imágenes 18 y 21).* |
-| **Candy Gutiérrez** | **Fase I:** Diagnóstico, FODA y Problemas | **🔄 AVANCE AVANZADO** | **85%** | • **Matriz FODA (`Cuadro N° 15`): Aprobada (10/10)**.<br>• **Problema N° 2 (`Cuadro N° 16`): Aprobado**.<br>• **Imagen del Árbol del Problema: Actualizada a 2026** (verificada visualmente sin mención a Excel ni "sin tecnología").<br>• **Reflexión Crítica Fase I: Aprobada**.<br>• Factibilidad (4 dimensiones) redactada. | • **Factibilidad Económica/Técnica:** Quitar restos de facturación/auditoría financiera/liquidez, `Next.js`, `dory_backend`, conexión directa al núcleo ADempiere y Portal de Clientes como terminado.<br>• **Párrafos Narrativos del Problema:** Limpiar menciones a *hojas de cálculo*, *facturación*, `Next.js`, `dory_backend` y anglicismo *"highly costoso"*.<br>• **Cuadro N° 16:** Ajustar intro (*"gestión manual"*) y Problema 5 (conexión directa con núcleo ADempiere).<br>• **Árbol del Problema:** Cambiar `Imagen N° 20` (choca con `Imagen N° 20` de Fase II). |
-| **Jesús Hernández** | **Fase I:** Modelo de Negocio y Diagramas | **🔄 REVISIÓN REQUERIDA** | **80%** | • **4 Tablas CUN (`CU-01` al `CU-04`):** Completas en Cuadros 11 al 14.<br>• **Diagrama CUN:** Montado.<br>• **Diagrama de Actividad:** Imagen montada.<br>• Metodología RECLAMO incorporada. | • **Hallazgo visual en Diagrama de Actividad:** La imagen montada describe el proceso viejo (*"ciclo mensual de facturación"* y *"transcripción manual hacia hojas de cálculo"*); debe rehacerse para el flujo 2026.<br>• **Inconsistencia en Diagrama CUN:** En la imagen `CU-03` y `CU-04` están invertidos respecto a los Cuadros 13 y 14.<br>• **Rótulos y formato:** Faltan números `Imagen N°` y `Fuente` en CUN, Actividad y 4 flujogramas (2 mencionan `dory_backend`); título cortado en Cuadro 11; fuentes `(2025)` en Cuadros 3, 6 y 11–14; menciones a facturación en Cuadros 3, 6 y 13; saltos de numeración (`3 → 6 → 11`). |
-| **Albany Reyes** | **Fase I:** Organigrama, Contexto y Legal | **⏳ PENDIENTE CRÍTICO** | **70%** | • Reseña histórica, Misión, Visión y base legal (CRBV, LOCTI, Plan 7T, Decreto 3.390) redactadas. | • **`Imagen N° 2` (Organigrama):** Confirmado visualmente que sigue la imagen de 2025 (`Albujas R. Jesús A 2025`) con jerarquía errónea.<br>• **Fundamentación Legal:** **Falta incluir la Ley de Infogobierno** (no figura en el Google Doc actual) y limpiar menciones a `Next.js`, `dory_backend`, `facturación` y `hojas de cálculo` (Plan 7T).<br>• **Contexto y Objetivos:** Depurar `Next.js`, `dory_backend`, `facturación` y Portal de Clientes (`RF-12`) como terminado. |
-| **Giovana Garrido** | **Fase III:** Pruebas y Auditoría | **⚠️ RETRASO CRÍTICO** | **5%** | • Plan de choque y guía detallada listos en [`pst-4-auditoria-giovana-fase-3.md`](./pst-4-auditoria-giovana-fase-3.md). | • **Sin avances en 24 días:** Toda la Fase III sigue siendo texto de dic. 2025 con 9 menciones a **Apache Superset**, fechas `02/12/2025` y `03/12/2025`, códigos viejos (`RF-BOT-001`, `RF-ADM-003`), restos de *"activos"* (PST II), `Cuadros 17-18` mal numerados y **sin Informe de Auditoría Informática**.<br>• Equipo de apoyo asignado: Daniel Pérez, José Zúñiga y Albany Reyes. |
+| **Transversal (Equipo)** | **Preliminares y Planificación:** Portada, Índices, Cronograma y Alcance | **🔄 LISTO PARA REVISIÓN PARCIAL** | **75%** | • Portada y contraportada unificadas con título oficial y fecha `Noviembre de 2026`.<br>• 3 índices viejos con *Activos Fijos* (PST II) purgados y reservados para generación final.<br>• **Alcance del Proyecto** 100% reescrito y alineado con PST IV y Fase II.<br>• Cuadro N° 1 actualizado (2026). | • Completar `Cuadro N° 2` (Cronograma) al definir fechas con el equipo/docente.<br>• Al cierre del informe: completar cédula docente (`xxxxxxxx`), Código PST, Tutores, actas/cartas y regenerar los 3 índices. |
+| **Daniel Pérez** | **Fase II:** Requerimientos y CUS | **✅ 100% COMPLETADO** | **100%** | • 13 Requerimientos Funcionales (`RF-01` al `RF-13`).<br>• 15 Requerimientos No Funcionales (`RNF-01` al `RNF-15`).<br>• 10 fichas CUS (`CUS-01` a `CUS-10`).<br>• **4 diagramas CUS separados y rotulados** (`Imágenes N° 10, 11, 12 y 13`) con fuente `Pérez Daniel (2026)`. | *Fase II cerrada y aprobada.* |
+| **José Zúñiga** | **Fase II:** Arquitectura, BD y UML *(+ Apoyo Depuración Fase I)* | **✅ 100% COMPLETADO** | **100%** | • Arquitectura de 3 pilares (`Imagen N° 14`), Clases (`Imagen N° 15`), Secuencia (`Imagen N° 16`).<br>• Modelo E/R (`Imagen N° 17`) y **19 tablas de Diccionario de Datos** (`Cuadros N° 19 al 37`).<br>• Navegación y Carta Estructurada vertical (`Imágenes N° 18 y 19`), Componentes y Despliegue (`Imágenes N° 20 y 21`).<br>• MeRinde + RECLAMO y Reflexión Crítica Fase II.<br>• **Depuración textual completa de Preliminares y Fase I verificada al 27/11.** | *Fase II cerrada y aprobada.* *(Siguiente frente asignado: apoyo Implantación Fase III y Diagramas de Red Fase IV).* |
+| **Candy Gutiérrez** | **Fase I:** Diagnóstico, FODA y Problemas | **✅ 100% COMPLETADO** | **100%** | • **Matriz FODA (`Cuadro N° 15`): Aprobada (10/10)**.<br>• **Abordaje, Factibilidad (4 dimensiones), Párrafos Narrativos y Cuadro N° 16:** 100% depurados sin restos de facturación, hojas de cálculo, `Next.js`, `dory_backend` ni núcleo ADempiere.<br>• **Árbol del Problema:** Imagen actualizada a 2026 y renumerada correctamente como **`Imagen N° 9`**. <br>• **Reflexión Crítica Fase I: Aprobada**. | *Sección de Fase I cerrada y aprobada.* *(Siguiente frente asignado: Matriz de 7 Riesgos en Fase IV).* |
+| **Jesús Hernández** | **Fase I:** Modelo de Negocio y Diagramas | **🔄 SOLO IMÁGENES PENDIENTES** | **85%** | • **4 Tablas CUN (`CU-01` al `CU-04`), Cuadro 3, Cuadro 6 y Necesidad Tecnológica:** Textos 100% depurados, título del Cuadro 11 corregido y fuentes actualizadas a `(2026)`.<br>• Metodología RECLAMO incorporada. | • **Solo pendiente visual (imágenes):**<br>  1. Reemplazar **Diagrama de Actividad** (la imagen actual todavía muestra *hojas de cálculo* y *ciclo mensual de facturación*).<br>  2. Alinear etiquetas `CU-03` y `CU-04` en imagen del **Diagrama CUN** con los Cuadros 13 y 14.<br>  3. Rotular `Imagen N°` y `Fuente (2026)` en CUN, Actividad y 4 flujogramas del Mapa de Procesos (limpiar `dory_backend` en 2 flujogramas). |
+| **Albany Reyes** | **Fase I:** Organigrama, Contexto y Legal | **🔄 SOLO IMAGEN PENDIENTE** | **85%** | • Reseña histórica, Misión y Visión aprobadas.<br>• **Contexto, Objetivos y Fundamentación Legal:** 100% depurados (título oficial unificado, **Ley de Infogobierno incorporada**, sin `Next.js`, `dory_backend`, `facturación` ni `hojas de cálculo`). | • **Solo pendiente visual:** Reemplazar **`Imagen N° 2` (Organigrama Estructural)** — sigue la imagen vieja de 2025 (`Fuente: Albujas R. Jesús A 2025`) con jerarquía errónea. Debe montarse el organigrama 2026 de 3 ramas (`Reyes S. Albany A., 2026`). |
+| **Giovana Garrido** | **Fase III:** Pruebas y Auditoría | **⚠️ RETRASO CRÍTICO** | **5%** | • Plan de choque y guía detallada listos en [`pst-4-auditoria-giovana-fase-3.md`](./pst-4-auditoria-giovana-fase-3.md). | • **Sin avances en el documento:** Toda la Fase III sigue siendo texto de dic. 2025 con 9 menciones a **Apache Superset**, fechas `02/12/2025` y `03/12/2025`, códigos viejos (`RF-BOT-001`, `RF-ADM-003`), restos de *"activos"* (PST II), `Cuadros 17-18` mal numerados y **sin Informe de Auditoría Informática**.<br>• Equipo de apoyo asignado: Daniel Pérez, José Zúñiga y Albany Reyes. |
 
 ---
 
@@ -50,65 +50,44 @@ Fase V   (Manuales y Normativas):  [░░░░░░░░░░░░░░�
 
 #### 👤 1. Jesús Hernández (Coordinación de Fase I, Metodología y Procesos)
 
-> **Estado:** **🔄 REVISIÓN REQUERIDA (27/11/2026)**  
+> **Estado:** **🔄 SOLO IMÁGENES Y RÓTULOS PENDIENTES (27/11/2026)**  
 > **Guía Asignada:** 📖 Consultar [Auditoría y Guía de Tareas - Jesús Hernández](./pst-4-auditoria-jesus-h-fase-1.md)  
 > **✅ Verificado y Listo:**
-> - [x] **Plantillas CUN (Cuadros N° 11 al 14):** Vaciadas (`CU-01 Registrar caso`, `CU-02 Gestionar caso`, `CU-03 Generar reporte`, `CU-04 Recibir reportes`).
-> - [x] **Diagrama CUN:** Imagen incorporada.
-> - [x] **Metodología de Calidad RECLAMO:** Incorporada en el informe.
+> - [x] **Plantillas CUN (Cuadros N° 11 al 14), Cuadros 3 y 6, Objetivos de Unidad y Necesidad Tecnológica:** Textos depurados, título del Cuadro 11 completado y fuentes actualizadas a `(2026)`.
+> - [x] **Metodología de Calidad RECLAMO:** Incorporada en la Fase II.
 
 > [!WARNING]
-> **⏳ Hallazgos críticos y de formato pendientes (Jesús Hernández):**  
-> 1. **Reemplazar Imagen del Diagrama de Actividad:** La inspección visual confirmó que la imagen montada describe el flujo manual de PST III (*"¿Llega el fin del ciclo mensual de facturación?"*, *"Transcripción manual hacia hojas de cálculo"*, *"Facturación emitida"*). Debe sustituirse por el flujo 2026 (Discord → Dory → Supabase → NexoInt).  
-> 2. **Alinear Diagrama CUN con Tablas 13 y 14:** En la imagen del CUN, `CU-03` y `CU-04` están invertidos respecto a los cuadros de abajo.  
-> 3. **Rotulado Formal:** Agregar número `Imagen N°` y `Fuente: Hernández H. Jesús A. (2026)` a los 4 flujogramas del Mapa de Procesos (limpiar mención a `dory_backend` en 2 de ellos), al Diagrama CUN y al Diagrama de Actividad.  
-> 4. **Cuadros 3, 6 y 11 al 14:** Corregir título cortado del Cuadro 11 (`Plantilla de especificación: Registrar caso (CU-01)`), actualizar fuentes `(2025)` → `(2026)`, depurar menciones a facturación/`dory_backend` y corregir saltos de numeración (`3 → 6 → 11`).
-
-<details>
-<summary><b>📂 Ver Detalle Técnico de Tareas de Jesús Hernández</b></summary>
-<br>
-
-* **Responsabilidad Principal:** Coordinar la estructuración del Modelo de Negocio (Sección III) y la metodología de calidad RECLAMO.
-* **Guía de Apoyo:** Ver [Sección 2 de pst-4-arquitectura.md](./pst-4-arquitectura.md#2-fase-i-planificación-diagnóstico-y-modelo-de-negocio).
-* **Flujograma esperado para el Diagrama de Actividad 2026:**
-  - Cliente reporta en Discord ➔ Bot Dory abre hilo y exige Tópico/Tipología ➔ Consultor atiende y ejecuta `/cerrar_hilo` con tiempo operativo consumido ➔ Supabase (esquema `dory`) almacena caso y tiempos ➔ NexoInt despliega indicadores y reportes auditables a gerencia.
-
-</details>
+> **⏳ Pendientes exclusivamente gráficos (Jesús Hernández):**  
+> 1. **Reemplazar Imagen del Diagrama de Actividad:** La imagen montada describe el flujo manual viejo (*"ciclo mensual de facturación"* y *"hojas de cálculo"*). Sustituir por el flujo operativo 2026 (Discord → Dory → Supabase → NexoInt).  
+> 2. **Alinear Diagrama CUN con Tablas 13 y 14:** Corregir el intercambio entre `CU-03` y `CU-04` dentro de la imagen del CUN.  
+> 3. **Rotulado Formal:** Agregar número `Imagen N° 3` a `Imagen N° 8` y `Fuente (2026)` a los 4 flujogramas (limpiar mención a `dory_backend` en 2 de ellos), al Diagrama CUN y al Diagrama de Actividad.
 
 ---
 
 #### 👤 2. Albany Reyes (Contexto Empresarial, Organigrama y Fundamentación Legal)
 
-> **Estado:** **⏳ PENDIENTE CRÍTICO DE CORRECCIÓN (27/11/2026)**  
+> **Estado:** **🔄 SOLO ORGANIGRAMA PENDIENTE (27/11/2026)**  
 > **Guía Asignada:** 📖 Consultar [Auditoría y Guía de Tareas - Albany Reyes](./pst-4-auditoria-albany-fase-1.md) y [Guía de Organigrama 2026](./pst-4-organigrama-guia.md)  
 > **✅ Verificado y Listo:**
 > - [x] **Reseña Histórica, Misión y Visión:** Redactadas y aprobadas.
-> - [x] **Base Legal Inicial:** Citas de CRBV Art. 110, LOCTI, Plan 7T y Decreto 3.390 redactadas.
+> - [x] **Contexto, Objetivos y Fundamentación Legal:** Depurados al 100% y con la **Ley de Infogobierno incorporada**.
 
 > [!WARNING]
-> **⏳ Tareas Críticas Pendientes (Albany Reyes):**  
-> 1. **Reemplazar la Imagen N° 2 del Organigrama:** Verificado visualmente que sigue la imagen de 2025 (`Fuente: Albujas R. Jesús A (2025)`) con jerarquía errónea (todos bajo "Analistas Funcionales" y Waditza subordinada a Jesús Albujas y José Uzcátegui). Debe montarse la estructura 2026 con las 3 ramas independientes (Funcional, Ingeniería/Integraciones y Proyectos con José Uzcátegui) y fuente `Reyes S. Albany A. (2026)`.  
-> 2. **Incorporar Ley de Infogobierno en Fundamentación Legal:** No existe aún en el Google Docs.  
-> 3. **Depurar restos de texto viejo en Contexto, Objetivos y Legal:** Sustituir `Next.js` → `React 19 + Vite`, eliminar `dory_backend`, reemplazar *facturación / cierres de facturación / hojas de cálculo* por *registro de tiempo operativo y auditoría*, y aclarar que el Portal de Clientes (`RF-12`) está en desarrollo.
+> **⏳ Único Pendiente Crítico en Fase I (Albany Reyes):**  
+> **Reemplazar la `Imagen N° 2` del Organigrama:** Sigue la imagen de 2025 (`Fuente: Albujas R. Jesús A (2025)`) con jerarquía errónea. Montar la estructura 2026 de 3 ramas independientes (Funcional, Ingeniería/Integraciones y Proyectos con José Uzcátegui) y fuente `Reyes S. Albany A. (2026)`.
 
 ---
 
 #### 👤 3. Candy Gutiérrez (Diagnóstico Situacional, FODA y Árbol de Problemas)
 
-> **Estado:** **🔄 EN AVANCE AVANZADO (27/11/2026)**  
+> **Estado:** **✅ 100% COMPLETADO Y APROBADO (27/11/2026)**  
 > **Guía Asignada:** 📖 Consultar [Auditoría y Correcciones Fase I - Candy Gutiérrez](./pst-4-auditoria-candy-fase-1.md)  
 > **✅ Verificado y Listo:**
-> - [x] **Matriz FODA (`Cuadro N° 15`): APROBADA (10/10)**, alineada a Discord/NexoInt/Supabase/Jarvis.
-> - [x] **Problema N° 2 (`Cuadro N° 16`): APROBADO**.
-> - [x] **Imagen del Árbol del Problema:** Verificada visualmente y actualizada a 2026 (sin Excel ni "sin tecnología").
-> - [x] **Reflexión Crítica de Fase I: APROBADA**.
-> - [x] **Estudio de Factibilidad:** Las 4 dimensiones redactadas.
-
-> [!NOTE]
-> **⏳ Tareas pendientes de limpieza (Candy Gutiérrez):**  
-> 1. **Factibilidad Económica y Técnica:** Reemplazar frases restantes de *"auditoría financiera / horas sin registrar o facturar / liquidez"*, `Next.js`, `dory_backend`, conexión directa al núcleo de `ADempiere` y Portal de Clientes presentado como ya terminado.  
-> 2. **Párrafos Narrativos del Problema y Cuadro N° 16:** Eliminar menciones a *hojas de cálculo*, *facturación formal*, `Next.js`, `dory_backend` y el anglicismo *"highly costoso"*; ajustar intro de Tabla de Problemas (*"gestión manual"*) y Problema 5 (conexión directa con ADempiere).  
-> 3. **Renumerar Árbol del Problema:** Cambiar el rótulo `Imagen N° 20` (choca con la `Imagen N° 20` de Fase II) al número correlativo correcto de Fase I.
+> - [x] **Abordaje y Estudio de Factibilidad (4 dimensiones):** Depurados al 100% (sin facturación, `Next.js`, `dory_backend` ni núcleo ADempiere).
+> - [x] **Párrafos Narrativos del Problema:** Depurados sin hojas de cálculo, facturación ni anglicismos.
+> - [x] **Matriz FODA (`Cuadro N° 15`) y Tabla de Problemas (`Cuadro N° 16`):** Aprobadas al 100%.
+> - [x] **Árbol del Problema:** Imagen 2026 verificada y renumerada como **`Imagen N° 9`**.
+> - [x] **Reflexión Crítica de Fase I:** Aprobada.
 
 ---
 
@@ -135,10 +114,11 @@ Fase V   (Manuales y Normativas):  [░░░░░░░░░░░░░░�
 > - [x] **Visión Arquitectónica General:** 3 pilares (`NexoInt Web`, `discord_bot / Dory / Jarvis`, `Supabase Cloud esquema dory`) y delimitación de módulos en desarrollo (`Imagen N° 14`).
 > - [x] **Modelo de Diseño:** 4 paquetes de clases (`Imagen N° 15`) y flujo de interacción global (`Imagen N° 16`).
 > - [x] **Modelo de Datos Relacional y Diccionario de Datos:** `Imagen N° 17` (E/R esquema `dory`) y **19 tablas completas** (`Cuadros N° 19 al 37`).
-> - [x] **Mapa de Navegación y Carta Estructurada:** `Imagen N° 18` (Flujo de Navegación/Auth) e `Imagen N° 19` (Carta Estructurada vertical en 5 columnas, verificada visualmente).
+> - [x] **Mapa de Navegación y Carta Estructurada:** `Imagen N° 18` (Flujo de Navegación/Auth) e `Imagen N° 19` (Carta Estructurada vertical en 5 columnas).
 > - [x] **Interfaz de Usuario y Formularios:** Vistas web y comandos slash en Discord.
 > - [x] **Diagrama de Componentes y Despliegue:** `Imagen N° 20` e `Imagen N° 21`.
 > - [x] **Reflexión Crítica de la Fase II:** Redactada conforme a Trayecto IV (`Fuente: Zúñiga S. José D., 2026`).
+> - [x] **Apoyo Transversal (27/11):** Depuración textual completa de Preliminares y Fase I en el informe oficial.
 
 ---
 
@@ -240,15 +220,15 @@ Conforme a la **Normativa Oficial PNFI 2018 (Trayecto IV)**, una vez cerradas la
 
 ```mermaid
 flowchart TD
-    subgraph Prelim ["Preliminares: Portada e Índices (35%)"]
-        P0["Purgar Activos Fijos de índices, actualizar fecha y unificar título"]
+    subgraph Prelim ["Preliminares: Listos para Revisión Parcial (75%)"]
+        P0["✅ Portada/Índices limpios | ⏳ Datos/actas e índices definitivos al cierre"]
     end
 
-    subgraph Fase_I ["Fase I: Limpieza Final (85%)"]
-        C1["Candy: Limpiar Factibilidad, Párrafos Problema y renumerar Árbol"]
+    subgraph Fase_I ["Fase I: Texto 100% Limpio — Solo Imágenes Pendientes (92%)"]
+        C1["Candy: ✅ 100% Aprobada"]
         J1["Jesús H: Rehacer Diagrama Actividad, alinear CUN y rotular figuras"]
-        A1["Albany: Organigrama 2026, Ley Infogobierno y depurar Next.js/facturación"]
-        T1["Equipo: Completar Cuadro 2 Cronograma y limpiar Alcance"]
+        A1["Albany: Reemplazar Imagen 2 Organigrama 2026"]
+        T1["Equipo: Definir fechas en Cuadro 2 Cronograma"]
     end
 
     subgraph Fase_II ["Fase II: Aprobada (100%)"]

@@ -6,45 +6,18 @@
 
 ---
 
-## 📌 Estado de Avance al 27 de Noviembre de 2026
+## 📌 Estado Final en Fase I: ✅ 100% COMPLETADA Y APROBADA (27/11/2026)
 
-Tras la auditoría integral (texto, tablas e inspección visual de imágenes) del documento en Google Docs, se confirman **4 logros clave ya completados y aprobados**:
+Tras la jornada de depuración textual y verificación directa del Google Docs del **27 de noviembre de 2026**, todos los apartados de Diagnóstico Situacional, Viabilidad y Formulación del Problema quedaron **100% limpios, coherentes con PST IV y aprobados**:
 
-1. **✅ Matriz FODA (`Cuadro N° 15`): APROBADA (10/10).** Alineada al 100% a PST IV (Discord ↔ NexoInt ↔ Supabase, supervisión humana de IA en Jarvis, delimitación honesta de componentes en desarrollo).
-2. **✅ Problema N° 2 (`Cuadro N° 16`): APROBADO.** Corregido a *"Dificultad para auditar y consolidar los tiempos operativos invertidos por el personal técnico en la atención de casos"*.
-3. **✅ Imagen del Árbol del Problema: ACTUALIZADA A 2026 (Verificada Visualmente).** Ya refleja el problema central de *"Fragmentación en el seguimiento administrativo y carencia de una consola web centralizada"*, sin menciones a Excel ni procesos "sin tecnología".
-4. **✅ Reflexión Crítica de la Fase I: APROBADA.** Redacción formal de Trayecto IV diferenciando correctamente Dory, Jarvis y NexoInt.
-
----
-
-## ⏳ Pendientes Menores de Limpieza (Auditoría 27/11/2026)
-
-Solo restan **3 ajustes puntuales** en texto y numeración para cerrar esta sección al 100% sin contradicciones con la Fase II:
+1. **✅ Abordaje y Estudio de Factibilidad (4 dimensiones):** Depurados completamente — cero menciones a `Next.js`, `dory_backend`, conexión directa al núcleo de `ADempiere`, facturación, liquidez ni pérdidas de ingresos.
+2. **✅ Párrafos Narrativos del Problema:** Limpios — eliminadas las menciones heredadas a *hojas de cálculo*, *facturación formal*, `Next.js`, `dory_backend` y anglicismos.
+3. **✅ Matriz FODA (`Cuadro N° 15`): APROBADA (10/10).** Alineada a Discord ↔ NexoInt ↔ Supabase, supervisión humana de IA en Jarvis y delimitación de módulos en desarrollo.
+4. **✅ Tabla de Jerarquización de Problemas (`Cuadro N° 16`): APROBADA.** Problema N° 2 y Problema N° 5 alineados al alcance real de 2026.
+5. **✅ Árbol del Problema (`Imagen N° 9`): APROBADO.** Imagen actualizada a 2026 y renumerada de `Imagen N° 20` a **`Imagen N° 9`** para eliminar el conflicto con la Fase II.
+6. **✅ Reflexión Crítica de la Fase I: APROBADA.**
 
 ---
 
-### 1. ⚠️ Estudio de Factibilidad (Económica y Técnica)
-* **En Factibilidad Económica:** Todavía persiste la frase *"contabilidad automatizada de las horas de servicio. Esto asegura una auditoría financiera impecable y elimina por completo las pérdidas de ingresos ocasionadas por horas de soporte técnico prestado que anteriormente quedaban sin registrar o facturar, impactando de manera directa y favorable en la liquidez y el control financiero de la empresa"*.
-  - 👉 **Ajuste:** Reemplazar por enfoque de **trazabilidad y auditoría operativa del tiempo técnico consumido**, eliminando *auditoría financiera*, *facturar*, *pérdidas de ingresos* y *liquidez*.
-  - También reemplazar `Next.js` por `React 19 + Vite`.
-* **En Factibilidad Técnica (e introducción de Factibilidad):**
-  - Eliminar referencias a `Next.js`, `dory_backend` y `react-pst-iv`.
-  - Eliminar la afirmación de conexión directa con el núcleo de `ADempiere` (el esquema `dory` en Supabase da soporte a clientes ERP, pero no se acopla directamente al núcleo de ADempiere).
-  - Aclarar que el Portal de Visibilidad del Cliente (`RF-12`) se encuentra **en desarrollo**, coherente con la Fase II.
-
----
-
-### 2. ⚠️ Párrafos Narrativos del Problema y Cuadro N° 16
-* **En Párrafos Narrativos de Formulación del Problema:**
-  - Eliminar la frase heredada de PST III sobre *"proceso manual de transcripción hacia hojas de cálculo... para proceder con la facturación formal"* y *"ausencia de una trazabilidad operativa y financiera"*.
-  - Corregir el anglicismo colado: *"tiempo crucial y **highly** costoso"* ➔ *"altamente costoso"*.
-  - Sustituir `Next.js` y `dory_backend` por la arquitectura real (`NexoInt Web` en React 19/Vite, `discord_bot` y `Supabase Cloud`).
-* **En Tabla de Jerarquización (`Cuadro N° 16`):**
-  - En el párrafo introductorio, cambiar *"derivados de la gestión de servicios **manual**"* por *"derivados de la fragmentación operativa del seguimiento"*.
-  - En el **Problema N° 5**, eliminar la frase *"falta de sincronización entre las solicitudes de los clientes y el núcleo del ERP (ADempiere)"* y enfocarla en la dispersión entre canales de Discord, trazabilidad técnica y consola administrativa.
-
----
-
-### 3. ⚠️ Renumeración de la Imagen del Árbol del Problema
-* Actualmente figura rotulada como **`Imagen N° 20: Árbol del Problema`** dentro de la Fase I, lo que colisiona con la **`Imagen N° 20: Diagrama de Componentes`** de la Fase II.
-* 👉 **Ajuste:** Cambiar al correlativo que le corresponda en Fase I (`Imagen N° 9`, inmediatamente después del Diagrama de Actividad y antes de la `Imagen N° 10` de Daniel Pérez en Fase II).
+## 🚀 Siguiente Asignación Activa (Fase IV)
+* **Matriz Integral de Evaluación de Riesgos (7 dimensiones)** en reemplazo de las 11 viñetas heredadas de PST III (Excel y facturación). Consultar el detalle en [`pst-4-plan-de-trabajo.md`](./pst-4-plan-de-trabajo.md#-fase-iv--resultados-y-logros-del-proyecto-0--texto-viejo-pst-iii-en-google-docs).

@@ -1,23 +1,23 @@
 # 📋 Auditoría y Guía de Tareas — Fase I: Organigrama Empresarial, Contexto y Fundamentación Legal
 > **Asignación:** Albany Reyes  
-> **Área:** Estructura Organizacional 2026, Descripción del Contexto, Intencionalidad, Fundamentación Legal y Limpieza de Preliminares  
+> **Área:** Estructura Organizacional 2026, Descripción del Contexto, Intencionalidad y Fundamentación Legal  
 > **Proyecto:** Proyecto Socio Tecnológico IV (PST IV) — PNFI / UPTEP "JJ Montilla"  
 > **Última Revisión y Verificación:** 27 de Noviembre de 2026  
 
 ---
 
-## 📌 Diagnóstico del Estado Actual en Google Docs (27/11/2026)
+## 📌 Diagnóstico Actualizado en Google Docs (27/11/2026)
 
-Tras la revisión actualizada del documento (`Proyecto Socio-tecnológico IV`), se verifica que la **Reseña Histórica, Misión, Visión y la base de Fundamentación Legal (CRBV, LOCTI, Plan 7T, Decreto 3.390)** están redactadas *(y las tablas CUN de la Sección III ya fueron completadas por Jesús Hernández)*. Sin embargo, persisten **4 pendientes críticos** que deben resolverse antes de enviar la Fase I a revisión docente:
+Tras la jornada de depuración textual del **27 de noviembre de 2026**, **todos los textos de esta sección quedaron 100% limpios y aprobados**:
+- [x] **Reseña Histórica, Misión y Visión:** Aprobadas.
+- [x] **Descripción del Contexto e Intencionalidad (Objetivo General y Específicos):** Depurados sin `Next.js`, `dory_backend` ni facturación.
+- [x] **Fundamentación Legal:** Título unificado, depurado de hojas de cálculo/facturación/`Next.js`, y **Ley de Infogobierno incorporada formalmente** como punto 5.
 
-1. **La `Imagen N° 2` (Organigrama Estructural)** sigue sin reemplazarse: mantiene la imagen de 2025 con jerarquía errónea.
-2. **En Fundamentación Legal falta incorporar la Ley de Infogobierno** (no figura en el Google Doc actual).
-3. **En Descripción del Contexto, Objetivos (Intencionalidad) y Fundamentación Legal** siguen presentes menciones desfasadas a `Next.js`, `dory_backend`, `facturación`, `hojas de cálculo` y el Portal de Clientes (`RF-12`) presentado como ya terminado.
-4. **Apoyo en Limpieza de Preliminares y Fase III:** Purgar los restos de *Activos Fijos* en los índices y apoyar en el purgado de *Superset* en Fase III.
+**Solo queda 1 tarea pendiente en Fase I (exclusivamente visual):** reemplazar la imagen del Organigrama Estructural.
 
 ---
 
-## 1. 🚨 Tarea Prioritaria 1: Corrección del Organigrama Estructural (`Imagen N° 2`)
+## 🚨 Único Pendiente en Fase I: Reemplazar el Organigrama Estructural (`Imagen N° 2`)
 
 ### Problema Confirmado Visualmente (27/11/2026):
 - La imagen actual en el Google Doc mantiene fecha **`Fuente: Albujas R. Jesús A (2025)`**.
@@ -82,20 +82,6 @@ graph TD
 
 ---
 
-## 2. ⚠️ Tarea Prioritaria 2: Completar y Depurar la Fundamentación Legal
-
-1. **Agregar el apartado de la Ley de Infogobierno:** En el Google Doc actual solo aparecen CRBV Art. 110, LOCTI, Plan 7T y Decreto N° 3.390. Incorporar la fundamentación bajo la **Ley de Infogobierno** (uso de estándares abiertos, soberanía tecnológica y seguridad de la información).
-2. **Unificar el título del proyecto en la introducción legal:** Actualmente cita un título distinto al de la portada (*"SISTEMA WEB DE GESTIÓN DE INCIDENCIAS Y CONTROL DE HORAS DE SERVICIO..."*).
-3. **Corregir menciones desfasadas dentro de Legal:**
-   - En **CRBV / LOCTI / Decreto 3.390:** Reemplazar `Next.js` por `React 19 + Vite`, eliminar `dory_backend` y sustituir *"contabilidad de horas de servicio"* por *"trazabilidad y auditoría del tiempo operativo"*.
-   - En **Plan 7T (T2 y T4):** Eliminar *"precisión financiera"* y *"transcripción hacia hojas de cálculo"*.
-
----
-
-## 3. ⚠️ Tarea Prioritaria 3: Depurar Descripción del Contexto e Intencionalidad (Objetivos)
-
-1. **Descripción del Contexto:** Eliminar menciones a `dory_backend` y `react-pst-iv`; actualizar la fuente de `Imagen N° 1` (Google Maps) de `(2025)` a `(2026)`.
-2. **Objetivo General y Específicos (2, 5 y 6):**
-   - Sustituir *"precisión en la facturación"* y *"cierres de facturación"* por *"auditoría operativa y registro formal del tiempo consumido"*.
-   - Sustituir `Next.js` y `dory_backend` por la arquitectura real (`NexoInt Web` en React 19/Vite, `discord_bot` con Dory/Jarvis y `Supabase Cloud` esquema `dory`).
-   - En el **Objetivo Específico 5**, aclarar que el acceso externo de compañías / Portal de Visibilidad (`RF-12`) está delimitado como módulo **en desarrollo**, en coherencia con la Fase II.
+## 🚀 Siguientes Asignaciones Activas (Fases III y V)
+* **Fase III (Apoyo):** Limpieza de texto residual de Superset/2025 y renumeración de cuadros a partir del `Cuadro N° 38`.
+* **Fase V:** Manual de Normas y Procedimientos Operativos.
